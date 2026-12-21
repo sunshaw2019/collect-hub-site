@@ -1,5 +1,5 @@
-const CACHE = 'collect-hub-' + "mxxbott8";
-const FILES = ["./","./index.html","./manifest.webmanifest","./icon.svg","./assets/index-cg1Va4Ss.css","./assets/index-UlgY4ajx.js"];
+const CACHE = 'collect-hub-' + "mxxcdm5q";
+const FILES = ["./","./index.html","./manifest.webmanifest","./icon.svg","./assets/index-mqWKkPmq.css","./assets/index-DxeGN3uo.js"];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('collect-hub-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', event => {
